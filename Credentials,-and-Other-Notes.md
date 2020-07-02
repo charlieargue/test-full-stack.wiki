@@ -16,7 +16,7 @@ Google API KEY: AIzaSyAFPxA9RKSpu-LmeEDuANIDsYeyX49dcWE DECOMISH1
 - but then you need that fucking wrapper for it
 - DUDE< 
 
-# BASIC REQUIREMENT WAS FOR AWS! fuck...
+# BASIC REQUIREMENT WAS FOR AWS! 
 - submitted email contact to sales
 - and now chatting with live person
 - NOPE:switch to AWS DynamoDB now that we got that working (24-48 hours to setup)
